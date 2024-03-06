@@ -1,0 +1,1 @@
+[TinyML Challenge](https://challenge.aiforgood.itu.int/match/matchitem/91)
