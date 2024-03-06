@@ -1,1 +1,0 @@
-[GeoAI_Challenge](https://challenge.aiforgood.itu.int/match/matchitem/83)
