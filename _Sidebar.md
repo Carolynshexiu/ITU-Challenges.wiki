@@ -1,1 +1,1 @@
-TinyML Challenge[TinyML Challenge](https://challenge.aiforgood.itu.int/match/matchitem/91)
+[TinyML Challenge](https://challenge.aiforgood.itu.int/match/matchitem/91)
